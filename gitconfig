@@ -48,7 +48,7 @@
   whitespace = nowarn
 
 [branch]
-  autosetupmerge = true
+  autosetupmerge = simple
 
 [spice "repoSync"]
   restack = none
