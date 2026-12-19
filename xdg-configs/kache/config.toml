@@ -8,9 +8,5 @@ runtime_dir = "~/.local/state/kache"
 auto_clean_unused_units_days = 1
 auto_clean_idle_targets_days = 1
 auto_recover_targets = true
-# Blobs hardlinked into live target directories free no disk when evicted. Counted, they kept the
-# store over `local_max_size` for good, so every sweep evicted each entry no target held, even
-# ones the next build needed. Count only what the store alone keeps.
-count_held_in_max_size = false
 # Record why each miss missed, for `kache explain`.
 explain_miss = true
