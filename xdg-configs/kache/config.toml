@@ -1,8 +1,5 @@
 [cache]
-# Counts only blobs no target directory shares, and GC never removes a shared one. On the CI host
-# (2026-12-19) those were 31 of the store's 110 GiB: workspace binaries, test executables and
-# libraries from earlier commits, and 0.9 GiB of third-party crates.
-local_max_size = "8GiB"
+local_max_size = "40GiB"
 restore_max_size = "12GiB"
 auto_gc = true
 # Kache expands `~/`. Outside macOS's purgeable ~/Library/Caches, so the socket and lock survive.
