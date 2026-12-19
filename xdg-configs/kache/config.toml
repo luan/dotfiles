@@ -10,3 +10,7 @@ auto_clean_idle_targets_days = 1
 auto_recover_targets = true
 # Record why each miss missed, for `kache explain`.
 explain_miss = true
+# Program binaries: a thin main.rs and a link, rebuilt for nearly every commit and almost never hit
+# again, yet each one is the size of its whole program. They filled most of `local_max_size` and
+# pushed libraries out within minutes. Test executables, libraries and build scripts stay cached.
+bypass_argv = ["src/main.rs", "src/bin/"]
