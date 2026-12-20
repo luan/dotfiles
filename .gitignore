@@ -24,6 +24,3 @@ indowp
 # Runtime locks and personal session state.
 /xdg-configs/kache/.config.toml.lock
 /xdg-configs/tmux/.session-favorites
-
-# A machine-local mise override, linked in beside the shared config.
-xdg-configs/mise/config.override.toml
